@@ -1,0 +1,9 @@
+# Dependencias (se instalan con npm install)
+node_modules/
+
+# Variables de entorno con credenciales: NUNCA se suben a GitHub
+.env
+
+# Registros y archivos temporales
+*.log
+.DS_Store
